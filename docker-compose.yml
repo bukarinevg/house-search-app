@@ -23,6 +23,19 @@ services:
     networks:
       - home-search-app-network
 
+  node:
+    image: node:22-alpine
+    working_dir: /var/www
+    volumes:
+      - ./:/var/www
+    ports:
+      - "5173:5173"
+    command: sh -lc "npm install && npm run dev -- --host 0.0.0.0 --port 5173"
+    networks:
+      - home-search-app-network
+    depends_on:
+      - home-search-app
+
   db:
     image: mysql:8.4
     environment:
