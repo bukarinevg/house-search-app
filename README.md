@@ -8,7 +8,7 @@ cd
 2) Create an environment file
 
 ```bash
-cp .env.use.this .env
+cp .env.example .env
 ```
 
 3) Build and start all services
