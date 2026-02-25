@@ -20,13 +20,15 @@ export default defineConfig({
         headers: {
             'Access-Control-Allow-Origin': 'http://localhost:8080',
         },
+        watch: {
+            usePolling: true,
+            interval: 300,
+            ignored: ['**/storage/framework/views/**'],
+        },
         hmr: {
             host: 'localhost',
             port: 5173,
         },
         origin: 'http://localhost:5173',
-        watch: {
-            ignored: ['**/storage/framework/views/**'],
-        },
     },
 });

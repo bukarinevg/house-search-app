@@ -1,0 +1,20 @@
+.house-search-form :deep(.el-form-item__label) {
+    font-weight: 600;
+    color: #4b3f36;
+}
+
+.house-search-form__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.house-search-form__count {
+    font-size: 13px;
+    color: #7c7369;
+}
+
+.house-search-form__number :deep(.el-input__wrapper) {
+    width: 100%;
+}

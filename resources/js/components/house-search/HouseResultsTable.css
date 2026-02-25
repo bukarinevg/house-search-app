@@ -1,0 +1,3 @@
+.house-results__table :deep(.el-table__header) {
+    font-weight: 600;
+}

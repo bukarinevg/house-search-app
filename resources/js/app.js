@@ -1,5 +1,9 @@
 import './bootstrap';
 import { createApp } from 'vue';
+import ElementPlus from 'element-plus';
+import 'element-plus/dist/index.css';
 import HouseSearch from './components/HouseSearch.vue';
 
-createApp(HouseSearch).mount('#app');
+const app = createApp(HouseSearch);
+app.use(ElementPlus);
+app.mount('#app');

@@ -1,0 +1,44 @@
+.house-search__shell {
+    margin: 0 auto;
+    display: flex;
+    width: min(1100px, 100%);
+    flex-direction: column;
+    gap: 24px;
+    padding: 32px 16px 48px;
+}
+
+.house-search__header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.house-search__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 12px;
+    color: #9a7c55;
+    margin: 0;
+}
+
+.house-search__title {
+    font-family: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', serif;
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 0;
+    color: #1f1a14;
+}
+
+.house-search__hint {
+    margin: 0;
+    max-width: 640px;
+    color: #5f574f;
+    font-size: 14px;
+}
+
+.house-search__card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 18px 40px rgba(31, 26, 20, 0.08);
+    border: 1px solid rgba(218, 207, 196, 0.6);
+}

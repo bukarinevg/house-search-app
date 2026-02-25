@@ -1,0 +1,11 @@
+.house-results__footer {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #7c7369;
+}
+
+.house-results__more {
+    font-size: 13px;
+}
