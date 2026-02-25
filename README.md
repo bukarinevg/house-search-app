@@ -17,7 +17,7 @@ cp .env.example .env
 docker compose up --build -d
 ```
 
-4) Install dependencies
+4) Install backend dependencies
 
 ```bash
 docker compose exec home-search-app composer install
@@ -27,16 +27,6 @@ docker compose exec home-search-app composer install
 
 ```bash
 docker compose exec home-search-app php artisan migrate --seed
-```
-
-6) Install frontend dependencies and run Vite
-
-```bash
-docker compose exec home-search-node npm install
-```
-
-```bash
-docker compose exec home-search-node npm run dev
 ```
 
 - API endpoint: GET /api/houses
